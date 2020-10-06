@@ -14,3 +14,7 @@ API Routes:
 **/getSearchs**
    - Responsible for getting all the history of searches stored in the db
 
+
+Front-end:
+![](http://br928.teste.website/~banda081/front/front.png)
+
